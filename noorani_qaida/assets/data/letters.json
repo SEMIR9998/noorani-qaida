@@ -1,0 +1,147 @@
+[
+ {
+  "ar": "ا",
+  "nameAr": "ألف",
+  "nameAm": "አሊፍ"
+ },
+ {
+  "ar": "ب",
+  "nameAr": "باء",
+  "nameAm": "ባእ"
+ },
+ {
+  "ar": "ت",
+  "nameAr": "تاء",
+  "nameAm": "ታእ"
+ },
+ {
+  "ar": "ث",
+  "nameAr": "ثاء",
+  "nameAm": "ሳእ"
+ },
+ {
+  "ar": "ج",
+  "nameAr": "جيم",
+  "nameAm": "ጀም"
+ },
+ {
+  "ar": "ح",
+  "nameAr": "حاء",
+  "nameAm": "ሐእ"
+ },
+ {
+  "ar": "خ",
+  "nameAr": "خاء",
+  "nameAm": "ኸእ"
+ },
+ {
+  "ar": "د",
+  "nameAr": "دال",
+  "nameAm": "ዳል"
+ },
+ {
+  "ar": "ذ",
+  "nameAr": "ذال",
+  "nameAm": "ዛል"
+ },
+ {
+  "ar": "ر",
+  "nameAr": "راء",
+  "nameAm": "ራእ"
+ },
+ {
+  "ar": "ز",
+  "nameAr": "زاي",
+  "nameAm": "ዛይ"
+ },
+ {
+  "ar": "س",
+  "nameAr": "سين",
+  "nameAm": "ሲን"
+ },
+ {
+  "ar": "ش",
+  "nameAr": "شين",
+  "nameAm": "ሺን"
+ },
+ {
+  "ar": "ص",
+  "nameAr": "صاد",
+  "nameAm": "ሷድ"
+ },
+ {
+  "ar": "ض",
+  "nameAr": "ضاد",
+  "nameAm": "ዷድ"
+ },
+ {
+  "ar": "ط",
+  "nameAr": "طاء",
+  "nameAm": "ጧእ"
+ },
+ {
+  "ar": "ظ",
+  "nameAr": "ظاء",
+  "nameAm": "ዟእ"
+ },
+ {
+  "ar": "ع",
+  "nameAr": "عين",
+  "nameAm": "ዓይን"
+ },
+ {
+  "ar": "غ",
+  "nameAr": "غين",
+  "nameAm": "ጋይን"
+ },
+ {
+  "ar": "ف",
+  "nameAr": "فاء",
+  "nameAm": "ፈእ"
+ },
+ {
+  "ar": "ق",
+  "nameAr": "قاف",
+  "nameAm": "ቃፍ"
+ },
+ {
+  "ar": "ك",
+  "nameAr": "كاف",
+  "nameAm": "ካፍ"
+ },
+ {
+  "ar": "ل",
+  "nameAr": "لام",
+  "nameAm": "ላም"
+ },
+ {
+  "ar": "م",
+  "nameAr": "ميم",
+  "nameAm": "ሚም"
+ },
+ {
+  "ar": "ن",
+  "nameAr": "نون",
+  "nameAm": "ኑን"
+ },
+ {
+  "ar": "ه",
+  "nameAr": "هاء",
+  "nameAm": "ሀእ"
+ },
+ {
+  "ar": "و",
+  "nameAr": "واو",
+  "nameAm": "ዋው"
+ },
+ {
+  "ar": "ي",
+  "nameAr": "ياء",
+  "nameAm": "የእ"
+ },
+ {
+  "ar": "ء",
+  "nameAr": "همزة",
+  "nameAm": "ሐምዛ"
+ }
+]
